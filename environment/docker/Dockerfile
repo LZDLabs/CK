@@ -1,7 +1,7 @@
 # Ambiente completo x86_64: C/C++, ARM64 cruzado, Node, JDK, Android SDK/NDK e Geode.
 # Construa da RAIZ do repositório:
 #   docker build -f environment/docker/Dockerfile --target base -t lz-dev:base .
-#   docker build -f environment/docker/Dockerfile --target full -t lz-dev:full .   (~6 GB)
+#   docker build -f environment/docker/Dockerfile --target full -t lz-dev:full .   (~7 GB)
 FROM ubuntu:24.04 AS base
 ENV DEBIAN_FRONTEND=noninteractive LANG=C.UTF-8
 COPY toolchains /opt/lz/toolchains

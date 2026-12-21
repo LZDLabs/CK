@@ -30,6 +30,6 @@ Android SDK/NDK, Geode, Godot oficial e ThreadSanitizer ou AddressSanitizer do G
 
 ## Situação
 
-Não foi possível construir a imagem no ambiente de criação, porque a rede bloqueava o repositório de pacotes do Alpine. O job `docker` da [CI](../../.github/workflows/ci.yml) faz esse build; o resultado está no [STATUS](../../docs/STATUS.md).
+O job `docker` da [CI](../../.github/workflows/ci.yml) constrói a imagem e compila o template C++ dentro dela, sem rede: aprovado em 21/12/2026. O binário totalmente estático do exemplo acima não foi testado. Veja o [STATUS](../../docs/STATUS.md).
 
 Referências: [Alpine](https://docs.alpinelinux.org/), [diferenças da musl](https://wiki.musl-libc.org/functional-differences-from-glibc.html).

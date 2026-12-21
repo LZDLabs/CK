@@ -20,7 +20,7 @@ Scripts finos sobre as ferramentas padrão. Todos aceitam `--help`, falham com c
 | Linux ARM64 | `cpp.sh P --arch arm64` | Testado com QEMU |
 | APK debug, release e AAB | `android.sh P --apk-debug --apk --aab` | Compilado; não executado em aparelho |
 | Geode Android64 | `geode.sh P` | Compilado; não executado no jogo |
-| Windows (MSVC) | CMake direto | Pela CI |
+| Windows (MSVC) | CMake direto | Testado na CI |
 | Android nativo via CMake | `-DCMAKE_TOOLCHAIN_FILE=$NDK/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a` | Documentado |
 
 ## Exemplos

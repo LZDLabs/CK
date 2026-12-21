@@ -2,8 +2,8 @@
 
 | Imagem | Conteúdo | Tamanho aproximado |
 |---|---|---|
-| `lz-dev:base` | Ubuntu 24.04, GCC, Clang, CMake, ARM64 cruzado + QEMU, Node 22, JDK 21, ferramentas de análise | 2 GB |
-| `lz-dev:full` | base + Android SDK, NDK e Geode | 6 GB ou mais |
+| `lz-dev:base` | Ubuntu 24.04, GCC, Clang, CMake, ARM64 cruzado + QEMU, Node 22, JDK 21, ferramentas de análise | 2,6 GB |
+| `lz-dev:full` | base + Android SDK, NDK e Geode | 7,3 GB |
 | `lz-dev:alpine` | Alpine com Node 22 e C/C++ (musl) | menos de 1 GB |
 
 ```bash
@@ -23,6 +23,8 @@ environment/docker/run.sh --image lz-dev:full PROJETO -- bash
 O [run.sh](run.sh) monta só a pasta indicada, remove privilégios do kernel, limita processos e memória e roda com o seu usuário. Use `--no-network` com código em que você não confia.
 
 **Limites do isolamento:** a pasta montada pode ser alterada, e o kernel é compartilhado com o host. Para malware, use uma máquina virtual. Não monte `/var/run/docker.sock`, `~/.ssh` nem a pasta pessoal.
+
+O primeiro build de um mod Geode baixa dependências e por isso precisa de rede.
 
 ## Problemas comuns
 

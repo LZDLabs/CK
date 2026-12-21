@@ -1,6 +1,6 @@
 # Windows
 
-O script de instalação foi escrito em Linux e **não foi executado em um Windows com winget**. A CI compila o template C++ com MSVC; confira o resultado na aba Actions.
+A CI compila e testa o template C++ com MSVC (aprovado em 21/12/2026). O instalador só foi simulado com `-DryRun`: **a instalação real não foi testada**.
 
 ## Caminho recomendado
 

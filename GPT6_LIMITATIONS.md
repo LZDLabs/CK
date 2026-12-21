@@ -20,7 +20,7 @@ Este repositório não foi testado com o GPT-6. As opções de integração em [
 |---|---|---|
 | Sem Geometry Dash | Mod só compilado | Dono testa no aparelho |
 | Sem aparelho nem KVM | Toque, áudio, FPS e compras sem teste | Roteiro manual |
-| Sem Windows local | Instalador não testado; MSVC só na CI | GitHub Actions |
+| Sem Windows local | Instalador só simulado; MSVC só na CI | GitHub Actions |
 | ARM64 por emulação | Não mede desempenho | Runner ARM |
 | Sem número de WhatsApp | Bot não conectado | Número de teste |
 | Sem chave de assinatura | Release não publicável | Dono assina |

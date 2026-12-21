@@ -1,6 +1,6 @@
 # Compatibilidade
 
-**T** testado · **C** pela CI (veja a aba Actions) · **D** documentado, não testado · **N** não funciona
+**T** testado · **C** testado na CI · **D** documentado, não testado · **N** não funciona
 
 | Tarefa | Ubuntu 24.04 x86_64 | Windows 11 | Alpine | Linux ARM64 | macOS | Termux |
 |---|---|---|---|---|---|---|

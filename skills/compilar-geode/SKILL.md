@@ -8,7 +8,7 @@ description: Compila mods Geode de Geometry Dash para Android ARM64 em Linux, co
 1. Prepare:
 
 ```bash
-scripts/install/linux.sh && scripts/install/android-sdk.sh --ndk && scripts/install/geode.sh
+scripts/install/linux.sh --jdk && scripts/install/android-sdk.sh --ndk && scripts/install/geode.sh
 scripts/doctor.sh --profile geode
 ```
 

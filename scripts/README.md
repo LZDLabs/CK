@@ -11,7 +11,7 @@ Todos rodam a partir de qualquer pasta, aceitam `--help` e devolvem 0 só em cas
 | [install/android-sdk.sh](install/android-sdk.sh) | SDK e NDK do Google |
 | [install/geode.sh](install/geode.sh) | CLI, SDK e loader do Geode |
 | [install/godot.sh](install/godot.sh) | Godot e modelos de exportação |
-| [install/windows.ps1](install/windows.ps1) | Pacotes por winget. **Não testado** |
+| [install/windows.ps1](install/windows.ps1) | Pacotes por winget. Só simulado |
 
 ```bash
 scripts/doctor.sh --profile geode --json
