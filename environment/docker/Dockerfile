@@ -19,7 +19,9 @@ USER ubuntu
 FROM base AS full
 USER root
 ENV ANDROID_HOME=/opt/android-sdk GEODE_SDK=/opt/geode/sdk
+# O sdkmanager extrai os executáveis só para o dono; run.sh roda com o UID de quem chama.
 RUN /opt/lz/scripts/install/android-sdk.sh --dir "$ANDROID_HOME" --ndk \
  && /opt/lz/scripts/install/geode.sh --dir "$GEODE_SDK" --bin-dir /usr/local/bin \
- && git config --system --add safe.directory "$GEODE_SDK"
+ && git config --system --add safe.directory "$GEODE_SDK" \
+ && chmod -R go=u,go-w "$ANDROID_HOME" "$GEODE_SDK"
 USER ubuntu

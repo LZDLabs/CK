@@ -25,6 +25,7 @@
 | Combinação | Resultado | O que fazer |
 |---|---|---|
 | Geode 6 + NDK r28 | Não compila: a libc++ não tem `std::atomic_ref` | NDK r29. O GeoBR também tem um *shim* para o r28 |
+| `ANDROID_NDK_HOME` do sistema com NDK antigo | `Clang version is too old` no Geode, visto no GitHub Actions | Os scripts usam a versão fixada; `LZ_NDK_HOME` força outra |
 | GeoBR com Geode 6.0.0 + NDK r29 | Falha em módulos do `fmt` | `-DFMT_MODULE=OFF` |
 | Clang sem `libclang-rt-dev` | Sanitizer não liga | `scripts/install/linux.sh --extras` |
 | npm 10.9 + vitest 4.1.12 | npm aborta com `edgesOut` | vitest 5.1.2, usado no template |

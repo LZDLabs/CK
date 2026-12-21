@@ -49,6 +49,16 @@ jwt service_role > "$T/anon/a.txt"
 bad "check-secrets acusa JWT service_role"  scripts/check-secrets.sh --path "$T/anon"
 bad "check-secrets acusa arquivo .env"      scripts/check-secrets.sh --path "$T/envf"
 
+# --- escolha do NDK: a versão fixada vence a ANDROID_NDK_HOME herdada do sistema
+mkdir -p "$T/ndk27" "$T/sdk/platforms" "$T/sdk/ndk/$(. toolchains/versions.env; echo "$ANDROID_NDK")"
+ndk_env=(env -u LZ_NDK_HOME ANDROID_HOME="$T/sdk" ANDROID_NDK_HOME="$T/ndk27")
+# shellcheck disable=SC2016  # expande dentro do bash -c
+which_ndk='source scripts/lib/common.sh; [[ $(android_ndk) == "$1" ]]'
+ok  "NDK fixado vence ANDROID_NDK_HOME" "${ndk_env[@]}" bash -c "$which_ndk" _ "$T/sdk/ndk/$(. toolchains/versions.env; echo "$ANDROID_NDK")"
+ok  "LZ_NDK_HOME vence o fixado"        "${ndk_env[@]}" LZ_NDK_HOME="$T/ndk27" bash -c "$which_ndk" _ "$T/ndk27"
+rmdir "$T/sdk/ndk/"*
+ok  "sem o fixado, usa ANDROID_NDK_HOME" "${ndk_env[@]}" bash -c "$which_ndk" _ "$T/ndk27"
+
 # --- empacotamento
 ok  "package.sh"                     env SOURCE_DATE_EPOCH=1 build-system/package.sh "$T/clean" x-1.0 "$T/d1"
 sleep 1; touch "$T/clean/a.js"

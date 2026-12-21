@@ -116,7 +116,7 @@ fi
 if ndk="$(android_ndk)" && [[ -n $ndk ]]; then
   ndk_v="$(sed -n 's/^Pkg.Revision *= *//p' "$ndk/source.properties" 2>/dev/null)"
   if version_ge "${ndk_v:-0}" 29; then add ok android-ndk "$ndk_v"
-  else add warn android-ndk "$ndk_v: a libc++ do r28 não tem std::atomic_ref e o Geode 6 não compila" "scripts/install/android-sdk.sh --ndk"; fi
+  else missing geode android-ndk "$ndk_v em $ndk é antigo: o Geode 6 precisa do r29 (std::atomic_ref)" "scripts/install/android-sdk.sh --ndk"; fi
 else missing geode android-ndk "não encontrado" "scripts/install/android-sdk.sh --ndk"; fi
 
 # --- Geode -----------------------------------------------------------------

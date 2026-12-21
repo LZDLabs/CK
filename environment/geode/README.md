@@ -32,6 +32,10 @@ Nunca reaproveite a pasta de build entre versões.
 setup_geode_mod(${PROJECT_NAME} EXTERNALS geobr.gdps:1.0.3)
 ```
 
+## Qual NDK é usado
+
+Os scripts preferem a versão fixada em `versions.env`, mesmo que o sistema defina `ANDROID_NDK_HOME` com outra (os runners do GitHub fazem isso). Para forçar um NDK, use `LZ_NDK_HOME=/caminho`.
+
 ## O que o instalador resolve
 
 - `geode sdk install-binaries` pede um perfil com o jogo. O script baixa o loader do release oficial, confere o hash da versão fixada e o coloca em `bin/VERSÃO/`.

@@ -1,11 +1,20 @@
+# Versões maiores ficam de fora: mudam a combinação testada em toolchains/README.md
+# e são feitas à mão, com build. Alertas de segurança continuam gerando pull request.
 version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
     schedule: {interval: monthly}
+    groups: {actions: {patterns: ["*"]}}
   - package-ecosystem: npm
     directory: /templates/web
     schedule: {interval: monthly}
+    groups: {web: {patterns: ["*"]}}
+    ignore:
+      - {dependency-name: "*", update-types: ["version-update:semver-major"]}
   - package-ecosystem: gradle
     directory: /templates/android-kotlin
     schedule: {interval: monthly}
+    groups: {android: {patterns: ["*"]}}
+    ignore:
+      - {dependency-name: "*", update-types: ["version-update:semver-major"]}

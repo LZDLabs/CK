@@ -9,6 +9,7 @@ on:
       - templates/cpp-geode-mod/**
       - build-system/**
       - scripts/install/**
+      - scripts/lib/**
       - toolchains/versions.env
       - .github/workflows/mobile-builds.yml
   workflow_dispatch:

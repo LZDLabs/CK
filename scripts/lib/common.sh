@@ -67,10 +67,14 @@ android_home() {
 }
 
 android_ndk() {
+  # Ordem: LZ_NDK_HOME (escolha explícita), a versão fixada, ANDROID_NDK_HOME, a mais nova do SDK.
+  # ANDROID_NDK_HOME não vem primeiro: os runners do GitHub já a definem com um NDK antigo.
   local sdk d
+  if [[ -n "${LZ_NDK_HOME:-}" ]]; then printf '%s\n' "$LZ_NDK_HOME"; return 0; fi
+  sdk="$(android_home || true)"
+  if [[ -n "$sdk" && -d "$sdk/ndk/$ANDROID_NDK" ]]; then printf '%s\n' "$sdk/ndk/$ANDROID_NDK"; return 0; fi
   if [[ -n "${ANDROID_NDK_HOME:-}" && -d "$ANDROID_NDK_HOME" ]]; then printf '%s\n' "$ANDROID_NDK_HOME"; return 0; fi
-  sdk="$(android_home)" || return 1
-  if [[ -d "$sdk/ndk/$ANDROID_NDK" ]]; then printf '%s\n' "$sdk/ndk/$ANDROID_NDK"; return 0; fi
+  [[ -n "$sdk" ]] || return 1
   d="$(find "$sdk/ndk" -mindepth 1 -maxdepth 1 -type d 2>/dev/null | sort -V | tail -n1)"
   [[ -n "$d" ]] && printf '%s\n' "$d"
 }
