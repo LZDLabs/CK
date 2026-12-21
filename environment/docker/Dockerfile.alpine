@@ -1,0 +1,10 @@
+# Alpine (musl): bom para C/C++ estático, scripts e serviços Node pequenos.
+# NÃO serve para Android, Geode nem Godot: os binários oficiais são glibc.
+#   docker build -f environment/docker/Dockerfile.alpine -t lz-dev:alpine .
+FROM node:22-alpine AS base
+RUN apk add --no-cache bash
+COPY toolchains /opt/lz/toolchains
+COPY scripts /opt/lz/scripts
+RUN /opt/lz/scripts/install/linux.sh --extras
+WORKDIR /work
+USER node

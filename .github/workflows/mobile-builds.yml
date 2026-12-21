@@ -1,0 +1,71 @@
+name: Builds Android e Geode
+
+# Baixa vários GB de SDK, por isso só roda quando algo relevante muda.
+on:
+  push:
+    branches: [main, "claude/**"]
+    paths:
+      - templates/android-kotlin/**
+      - templates/cpp-geode-mod/**
+      - build-system/**
+      - scripts/install/**
+      - toolchains/versions.env
+      - .github/workflows/mobile-builds.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: APK + AAB
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: scripts/install/android-sdk.sh --dir "$HOME/android-sdk"
+      - run: build-system/android.sh templates/android-kotlin --test --lint --apk-debug --aab
+        env:
+          ANDROID_HOME: /home/runner/android-sdk
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: android-template
+          path: templates/android-kotlin/app/build/outputs/**/*.a[pa][kb]
+          if-no-files-found: error
+          retention-days: 7
+
+  geode:
+    name: Mod Geode (Android ARM64)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      ANDROID_HOME: /home/runner/android-sdk
+      GEODE_SDK: /home/runner/geode-sdk
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Toolchain
+        run: |
+          scripts/install/linux.sh
+          scripts/install/android-sdk.sh --dir "$ANDROID_HOME" --ndk
+          scripts/install/geode.sh --dir "$GEODE_SDK"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - run: scripts/doctor.sh --profile geode
+      - run: build-system/geode.sh templates/cpp-geode-mod
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: geode-template
+          path: templates/cpp-geode-mod/build/android64/*.geode
+          if-no-files-found: error
+          retention-days: 7

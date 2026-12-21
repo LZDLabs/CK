@@ -1,0 +1,11 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: {interval: monthly}
+  - package-ecosystem: npm
+    directory: /templates/web
+    schedule: {interval: monthly}
+  - package-ecosystem: gradle
+    directory: /templates/android-kotlin
+    schedule: {interval: monthly}

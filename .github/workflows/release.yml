@@ -1,0 +1,40 @@
+name: Release
+
+# Uma tag vX.Y.Z valida tudo, empacota de forma reproduzível, confere e publica um RASCUNHO.
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write # criar a release
+      id-token: write # assinar a procedência
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Conferir a tag
+        run: '[[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]'
+      - name: Validar
+        run: |
+          scripts/install/linux.sh --extras --cross-arm64
+          scripts/validate.sh
+      - name: Empacotar
+        run: |
+          mkdir -p "$RUNNER_TEMP/src"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/src"
+          build-system/package.sh "$RUNNER_TEMP/src" "lz-dev-env-${GITHUB_REF_NAME#v}" dist
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4.2.2
+        with:
+          subject-path: dist/*.tar.gz
+      - name: Publicar rascunho
+        run: gh release create "$GITHUB_REF_NAME" dist/* --draft --verify-tag --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

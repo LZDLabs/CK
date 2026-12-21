@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LZ Template</string>
+    <string name="tap_count">Toques: %1$d · melhor combo: %2$d</string>
+</resources>

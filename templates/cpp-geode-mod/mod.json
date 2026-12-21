@@ -1,0 +1,20 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "id": "lzlabs.template",
+  "name": "LZ Template Mod",
+  "version": "1.0.0",
+  "developer": "LZ Labs",
+  "description": "Minimal starting point: one hook, one setting.",
+  "settings": {
+    "greet-on-menu": {
+      "type": "bool",
+      "name": "Greet on menu",
+      "description": "Shows a notification when the main menu opens.",
+      "default": true
+    }
+  }
+}

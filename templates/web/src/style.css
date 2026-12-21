@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.5; }
+body { margin: 0; }
+main { max-width: 40rem; margin-inline: auto; padding: 1.5rem 1rem; }
+#scores { padding-inline-start: 1.5rem; }
+#scores li { padding-block: 0.25rem; overflow-wrap: anywhere; }

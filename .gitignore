@@ -1,0 +1,42 @@
+# Segredos: só .env.example é versionado
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+creds.json
+export_credentials.cfg
+
+# Builds e pacotes
+build/
+dist/
+out/
+*.apk
+*.aab
+*.geode
+*.o
+*.a
+*.so
+*.dll
+
+# Ferramentas
+node_modules/
+.gradle/
+.kotlin/
+local.properties
+.godot/
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+compile_commands.json
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+
+# Material privado: veja projects/README.md
+/private/
