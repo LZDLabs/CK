@@ -1,0 +1,48 @@
+name: LZ Clock Android
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "projects/clock-app/**"
+      - ".github/workflows/clock-app.yml"
+  pull_request:
+    paths:
+      - "projects/clock-app/**"
+      - ".github/workflows/clock-app.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    name: Doctor, validação, testes e APK
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Diagnóstico e validação rápida do CK
+        run: |
+          scripts/doctor.sh --profile base
+          scripts/validate.sh --quick
+      - name: Instalar Android SDK 36
+        run: scripts/install/android-sdk.sh --dir "$HOME/android-sdk"
+      - name: Testar e compilar APK
+        working-directory: projects/clock-app
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon testDebugUnitTest lint assembleDebug
+        env:
+          ANDROID_HOME: /home/runner/android-sdk
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: lz-clock-debug
+          path: projects/clock-app/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 7
