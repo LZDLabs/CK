@@ -90,7 +90,7 @@ Este é o desenho comum aos três jogos do usuário: cliente só pede, servidor 
 - **Monólito modular primeiro.** Separe em serviços por necessidade concreta: escala, linguagem ou isolamento diferentes.
 - Idempotência em toda escrita repetível: o cliente gera um `request_id` e o servidor o guarda como único.
 - Compatibilidade: campos novos opcionais, leitor tolerante, versão mínima do cliente controlada pelo servidor.
-- Simulação determinística quando o resultado precisa ser auditado: o servidor do PulseBreak reexecuta o replay.
+- Simulação determinística quando o resultado precisa ser auditado: o servidor de um jogo reexecuta o replay.
 - Um diagrama por nível (contexto, contêiner, componente) e só o que a equipe consegue manter atualizado.
 
 ## Erros comuns

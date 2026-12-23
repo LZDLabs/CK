@@ -1,6 +1,6 @@
 ---
 name: compilar-geode
-description: Compila mods Geode de Geometry Dash para Android ARM64 em Linux, com dependências, e valida o pacote .geode. Use ao mexer no GeoBR ou criar mods.
+description: Compila mods Geode de Geometry Dash para Android ARM64 em Linux, com dependências, e valida o pacote .geode. Use ao criar ou alterar mods.
 ---
 
 # Compilar mod Geode

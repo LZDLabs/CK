@@ -2,7 +2,7 @@
 
 ## Conceitos
 
-- **Processo sem estado**: sessão e arquivos ficam fora, então dá para reiniciar e duplicar. Exceções, como o Togi Bot com SQLite e sessão local, rodam em **uma** instância com volume persistente.
+- **Processo sem estado**: sessão e arquivos ficam fora, então dá para reiniciar e duplicar. Exceções, como um bot com SQLite e sessão local, rodam em **uma** instância com volume persistente.
 - **Autenticação** (quem é) × **autorização** (o que pode). A segunda é checada em cada operação.
 - **Trabalho demorado vai para fila**, e a resposta sai logo.
 - **Observabilidade**: logs estruturados, métricas (taxa, erros, duração) e rastreamento com ID por requisição.

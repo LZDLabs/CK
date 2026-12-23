@@ -30,4 +30,4 @@ scripts/validate.sh --strict    # também falha se algo foi pulado
 
 ## Pontos de parada
 
-Teste que escreve em **servidor real**, gasta dinheiro ou envia mensagem a pessoas. Os arquivos `live_*` do GeoBR estão nesse grupo.
+Teste que escreve em **servidor real**, gasta dinheiro ou envia mensagem a pessoas.

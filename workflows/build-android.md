@@ -10,8 +10,8 @@ doctor → versão → testes + lint → APK debug → aparelho → AAB assinado
 | Projeto | Comando |
 |---|---|
 | Gradle (template) | `build-system/android.sh PROJETO --test --lint --apk-debug` |
-| PulseBreak | `node tools/build-play.mjs` |
-| Knockout (Godot) | `./tools/build.sh debug` |
+| Godot | `godot --headless --path PROJETO --export-debug "PRESET" saida.apk` |
+| Outro | O comando que o projeto documenta |
 
 3. Instale e teste: `adb install -r APK`.
 4. Aumente `versionCode`.

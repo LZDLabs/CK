@@ -1,6 +1,6 @@
 # HTML e CSS
 
-Base do site da LZ Labs, do catálogo Mods.geode e da interface do PulseBreak.
+Base de qualquer site, app em WebView ou painel web.
 
 ## Conceitos
 
@@ -43,7 +43,7 @@ Grade de cartões sem media query, com tema claro/escuro e movimento reduzido:
 <main>
   <h1>Projetos</h1>
   <ul class="cards" style="list-style: none; margin: 0">
-    <li class="card"><h2>GeoBR</h2><p>Mod para Geometry Dash.</p><a href="/projetos/geobr">Ver GeoBR</a></li>
+    <li class="card"><h2>Exemplo</h2><p>Descrição do projeto.</p><a href="/projetos/exemplo">Ver Exemplo</a></li>
   </ul>
 </main>
 ```

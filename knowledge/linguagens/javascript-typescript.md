@@ -1,6 +1,6 @@
 # JavaScript e TypeScript
 
-Usado no PulseBreak (TypeScript), no Togi Bot (JavaScript ESM) e no site da LZ Labs (Next.js).
+Linguagem de navegador, servidor Node.js e ferramentas. Prefira TypeScript em código que vai durar.
 
 ## Conceitos
 

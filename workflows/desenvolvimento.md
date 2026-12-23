@@ -4,9 +4,9 @@
 pedido → entender → linha de base → branch → implementar → verificar → revisar → integrar → registrar
 ```
 
-1. **Entender.** Leia os documentos do projeto em `projects/`. Escreva o critério de pronto.
+1. **Entender.** Leia a documentação do projeto. Escreva o critério de pronto.
 2. **Linha de base.** `scripts/doctor.sh`, build e testes na branch atual. Falhas antigas ficam anotadas.
-3. **Branch.** `git switch -c tipo/assunto-curto` a partir da branch certa. No GeoBR, a certa depende da versão do jogo.
+3. **Branch.** `git switch -c tipo/assunto-curto` a partir da branch certa. Em mods, a certa depende da versão do jogo.
 4. **Implementar** em passos que compilam, com o papel [Coding](../agents/coding.md).
 5. **Verificar.** Testes do projeto, análise estática e o caso real mais próximo possível.
 6. **Revisar** o próprio diff com o papel [Reviewer](../agents/reviewer.md).

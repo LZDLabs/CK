@@ -10,7 +10,7 @@ O modelo só age pelas ferramentas que o produto oferece. Ler este repositório 
 
 Um agente de programação que rode em contêiner na nuvem ou no computador do dono, como o [Codex](https://developers.openai.com/codex).
 
-1. Conecte o GitHub e autorize **somente** os repositórios necessários. `CK` é público; GeoBR, PulseBreak e Knockout são privados e precisam de autorização própria.
+1. Conecte o GitHub e autorize **somente** os repositórios necessários. Repositório privado precisa de autorização própria.
 2. Script de preparação do ambiente:
 
 ```bash
@@ -29,7 +29,7 @@ Serve para arquitetura, revisão e explicação. O modelo não compila: peça *p
 
 ## Opção C: conversa sem integração
 
-Envie estes arquivos, nesta ordem: `AGENT_ONBOARDING.md`, a skill da tarefa e a pasta do projeto em `projects/`. Não envie `.env`, keystore nem log com dados pessoais.
+Envie estes arquivos, nesta ordem: `AGENT_ONBOARDING.md`, a skill da tarefa e os arquivos do seu projeto. Não envie `.env`, keystore nem log com dados pessoais.
 
 ## Opção D: API com ferramentas próprias
 
@@ -46,11 +46,10 @@ Execute dentro de `environment/docker/run.sh --no-network PASTA -- COMANDO`. Um 
 ## Mensagem inicial
 
 ```text
-Você vai continuar projetos da LZD Labs. Leia AGENTS.md e AGENT_ONBOARDING.md no repositório LZDLabs/CK.
+Use o repositório LZDLabs/CK como sua base de conhecimento e ferramentas. Leia AGENTS.md e AGENT_ONBOARDING.md nele.
 Primeiro diga quais ferramentas você tem de verdade: arquivos, terminal, rede, escrita no Git.
 Se tiver terminal, rode scripts/doctor.sh e scripts/validate.sh --quick e mostre o resultado.
-Depois leia projects/<projeto>/PROJECT.md, KNOWN_ISSUES.md e NEXT_STEPS.md.
-Resuma o estado, aponte divergências com o código e proponha o próximo passo antes de alterar algo.
+Para a tarefa, escolha uma skill em skills/README.md e abra só os guias de knowledge/ que faltarem.
 Não declare build ou teste sem executar. Tarefa: <descreva>.
 ```
 

@@ -9,8 +9,8 @@ Procedimentos curtos, um por tarefa. Cada `SKILL.md` tem um cabeçalho com `name
 | [compilar-cpp](compilar-cpp/SKILL.md) | Ao criar ou corrigir builds nativos. |
 | [compilar-arm64](compilar-arm64/SKILL.md) | Para gerar binários aarch64 ou investigar falhas que só ocorrem em ARM. |
 | [compilar-android](compilar-android/SKILL.md) | Em qualquer tarefa de build ou publicação Android. |
-| [compilar-geode](compilar-geode/SKILL.md) | Ao mexer no GeoBR ou criar mods. |
-| [exportar-godot](exportar-godot/SKILL.md) | Em tarefas do Knockout ou de jogos Godot. |
+| [compilar-geode](compilar-geode/SKILL.md) | Ao criar ou alterar mods. |
+| [exportar-godot](exportar-godot/SKILL.md) | Em tarefas de jogos Godot. |
 | [migrar-supabase](migrar-supabase/SKILL.md) | Para qualquer mudança de backend Supabase. |
 | [debug-sistematico](debug-sistematico/SKILL.md) | Sempre que algo falha e a causa não é evidente. |
 | [revisar-codigo](revisar-codigo/SKILL.md) | Antes de integrar qualquer mudança. |

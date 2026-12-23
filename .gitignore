@@ -38,5 +38,5 @@ compile_commands.json
 !.vscode/extensions.json
 .DS_Store
 
-# Material privado: veja projects/README.md
+# Anotações privadas locais
 /private/

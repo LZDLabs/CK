@@ -1,6 +1,6 @@
 # Supabase
 
-Backend de GeoBR, PulseBreak e Knockout. Projeto base testado: [template Supabase](../../templates/supabase/migrations/20260101000000_init.sql).
+PostgreSQL gerenciado com autenticação, API e funções. Projeto base testado: [template Supabase](../../templates/supabase/migrations/20260101000000_init.sql).
 
 ## Conceitos
 

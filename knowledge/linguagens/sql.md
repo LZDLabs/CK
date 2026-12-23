@@ -1,6 +1,6 @@
 # SQL
 
-PostgreSQL (via Supabase) no GeoBR, PulseBreak e Knockout; SQLite no Togi Bot. Modelagem e operação estão em [bancos de dados](../web/bancos-de-dados.md).
+PostgreSQL para serviços com vários usuários; SQLite para apps locais e uma única instância. Modelagem e operação estão em [bancos de dados](../web/bancos-de-dados.md).
 
 ## Conceitos
 

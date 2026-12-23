@@ -17,7 +17,7 @@ Um padrão é um nome para uma solução recorrente. Serve para comunicar, não 
 
 ## Exemplo
 
-Command com histórico, como nos editores do PulseBreak e do GeoBR, e uma máquina de estados explícita:
+Command com histórico, como em editores de fases, e uma máquina de estados explícita:
 
 ```js run
 import assert from 'node:assert/strict';

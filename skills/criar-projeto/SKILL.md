@@ -16,7 +16,7 @@ cp -r templates/web ~/meu-projeto && cd ~/meu-projeto && rm -rf node_modules dis
 4. Rode o build e os testes **antes** de mudar qualquer regra. É a sua linha de base.
 5. Traga `.gitignore`, `.editorconfig` e a CI. Mantenha as actions fixadas por SHA.
 6. Escreva um README com: para que serve, como rodar, como testar.
-7. Projeto permanente: crie `projects/NOME/` com os nove documentos ([regras](../../projects/README.md)).
+7. Projeto que vai durar: mantenha nele `KNOWN_ISSUES.md`, `CHANGELOG.md` e `NEXT_STEPS.md`, para outro agente poder continuar.
 
 ## Decisões que custam caro depois
 

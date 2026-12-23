@@ -13,7 +13,7 @@ scripts/validate.sh                   # antes de entregar
 ## Onde está cada coisa
 
 - Vai fazer uma tarefa? Abra **uma** skill em [skills/](skills/README.md).
-- Vai mexer em um projeto? Leia `PROJECT.md`, `KNOWN_ISSUES.md` e `NEXT_STEPS.md` em [projects/](projects/README.md).
+- Quer teoria ou exemplo? Abra o guia do tema em [knowledge/](knowledge/README.md).
 - Versão de ferramenta? Só em `toolchains/versions.env`.
 
 ## Regras

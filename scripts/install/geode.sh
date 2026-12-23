@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Instala Geode CLI + SDK + binário do loader para compilar mods Android 64 em Linux x86_64.
 # Uso: scripts/install/geode.sh [--dir DIR] [--version X.Y.Z] [--bin-dir DIR]
-#   --version  outra versão do SDK (ex.: 6.0.0, usada pelo GeoBR); sem hash fixado
+#   --version  outra versão do SDK (ex.: 6.0.0); sem hash fixado
 set -euo pipefail
 source "$(dirname "${BASH_SOURCE[0]}")/../lib/common.sh"
 

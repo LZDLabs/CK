@@ -41,21 +41,10 @@ Conferida em **21/12/2026**, em Ubuntu 24.04 x86_64, num contêiner em nuvem sem
 | Workflow de release | Não testado | Nenhuma tag criada |
 | Links externos | Parcial | 204 endereços: 29 responderam; 14 do GitHub recusaram o acesso automático e 161 ficaram fora do alcance da rede |
 
-## Projetos
-
-| Projeto | Testado | Compilado | Não testado |
-|---|---|---|---|
-| GeoBR | Testes de host; uma verificação falha | 1.17.2 para Android64 | Jogo, Windows, linha 2.2081 |
-| PulseBreak | 281 testes, tipos, build web | AAB e APK com chave descartável | Aparelho, compras, anúncios |
-| Knockout | Compilação, servidor e conexão ao lobby | APK debug, servidor | Aparelho, partida completa em rede |
-| Togi Bot | Instalação, banco, 173 comandos | n/a | WhatsApp, IA, contêiner |
-| LZ Labs | Lint e build | n/a | Navegador, site publicado |
-
 ## Pendente
 
 - Licença deste repositório: decisão do dono.
 - Servidor MCP para agentes sem terminal: só o contrato está documentado.
-- CI nos repositórios do GeoBR, PulseBreak, Knockout e LZ Labs.
 - iOS e macOS: fora do escopo.
 
-As pendências de cada projeto estão no `NEXT_STEPS.md` dele. Quem testar algo novo atualiza esta página com data e comando.
+Quem testar algo novo atualiza esta página com data e comando.

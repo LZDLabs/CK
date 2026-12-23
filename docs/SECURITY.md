@@ -27,8 +27,6 @@ O detector mostra arquivo, linha e tipo, nunca o valor. Ele cobre formatos conhe
 | ID de app do AdMob | Conta de serviço do Google |
 | Chave pública de assinatura | Keystore e senhas |
 
-Mesmo o que pode ir no cliente não é registrado aqui para os projetos privados.
-
 ## Execução isolada
 
 Código de terceiros roda em `environment/docker/run.sh --no-network`. Veja os limites em [Docker](../environment/docker/README.md).

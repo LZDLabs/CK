@@ -9,16 +9,16 @@ versão do GD → SDK certo → build → verificação → aparelho → pacote 
 3. Rode os testes de host (física, junção, rotas, texto).
 4. Compile pela skill [compilar-geode](../skills/compilar-geode/SKILL.md), companheiro primeiro.
 5. Confira `verify-artifact.sh`: ID, versão, arquitetura e hash.
-6. Copie para o aparelho e siga o roteiro manual. No GeoBR: [testes](../projects/geobr-mod/TESTING.md).
+6. Copie para o aparelho e siga o roteiro manual.
 7. **Envie o commit e a tag ao remoto antes de publicar.**
 8. Atualize a lista de versões com o SHA-256 do arquivo final.
 
 ## Sem computador
 
-Envie a branch; o workflow [Builds Android e Geode](../.github/workflows/mobile-builds.yml) compila o template. Para o GeoBR, falta criar um workflow igual no repositório dele.
+Envie a branch; o workflow [Builds Android e Geode](../.github/workflows/mobile-builds.yml) compila o template. Copie-o para o repositório do seu mod.
 
 ## Pontos de parada
 
-- A versão publicada é mais nova que a fonte disponível. É o caso atual da linha 2.2091.
+- A versão publicada é mais nova que a fonte disponível: recupere a fonte antes.
 - Publicação no canal de atualização, que chega sozinha aos jogadores.
 - Envio ao índice oficial, por causa da política sobre código gerado por IA.

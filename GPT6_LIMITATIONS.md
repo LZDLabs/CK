@@ -2,7 +2,7 @@
 
 ## Do que não foi transferido
 
-Pesos, treinamento, instruções internas, memória de conversas e o ambiente proprietário de outro modelo **não** estão aqui e não poderiam estar. O que há são métodos descritos, ferramentas públicas e estado de projeto. Seguir uma skill melhora a consistência; não garante o mesmo resultado de outro modelo.
+Pesos, treinamento, instruções internas, memória de conversas e o ambiente proprietário de outro modelo **não** estão aqui e não poderiam estar. O que há são métodos descritos e ferramentas públicas. Seguir uma skill melhora a consistência; não garante o mesmo resultado de outro modelo.
 
 ## Do modelo
 
@@ -30,7 +30,6 @@ Este repositório não foi testado com o GPT-6. As opções de integração em [
 ## Da documentação
 
 - Fotografia de 21/12/2026: versões envelhecem, e regras de loja também.
-- Por ser público, o repositório omite detalhes dos projetos privados.
 - Os guias são pontos de partida, não substituem a documentação oficial citada.
 - A verificação automática cobre exemplos marcados com `run`, links internos e templates; não prova que cada parágrafo está certo.
 

@@ -1,6 +1,6 @@
 # Java e Kotlin
 
-Kotlin é a linguagem recomendada para Android novo. O PulseBreak usa **Java** na camada nativa (WebView, AdMob, Billing), apesar de ser descrito como projeto Kotlin.
+Kotlin é a linguagem recomendada para Android novo. Java continua comum em camadas nativas pequenas, e os dois convivem no mesmo projeto.
 
 ## Conceitos
 

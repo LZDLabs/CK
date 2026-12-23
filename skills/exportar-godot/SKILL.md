@@ -1,6 +1,6 @@
 ---
 name: exportar-godot
-description: Importa, testa, exporta e executa projetos Godot 4 em modo headless, inclusive servidor dedicado e APK. Use em tarefas do Knockout ou de jogos Godot.
+description: Importa, testa, exporta e executa projetos Godot 4 em modo headless, inclusive servidor dedicado e APK. Use em tarefas de jogos Godot.
 ---
 
 # Exportar projeto Godot

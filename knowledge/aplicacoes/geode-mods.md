@@ -60,7 +60,7 @@ class $modify(NewsMenuLayer, MenuLayer) {
 
 - Ache nós por ID (`getChildByID`) e confira nulo: outros mods mudam a árvore.
 - Use *layouts* em vez de posições fixas; teste em telas estreitas e largas.
-- Separe lógica de tela: o GeoBR testa física do Arrow, junção de edições e rotas em Linux, sem o jogo.
+- Separe lógica de tela: física, dados e rotas podem ser testados em Linux, sem o jogo.
 - Leia `matjson` com `Result`; valide tamanho e tipo de tudo que vem da rede.
 - Autoatualização: só HTTPS, com SHA-256 conferido antes de trocar o arquivo.
 - Mantenha uma pasta de build por versão de GD e plataforma.
@@ -70,8 +70,8 @@ class $modify(NewsMenuLayer, MenuLayer) {
 - Capturar `this` em callback sem vínculo com a tela: crash ao sair rápido.
 - `release()` sem `retain()`, ou guardar `CCNode*` sem `Ref<T>`.
 - Não chamar a função original ou ignorar o `false` de `init`.
-- Vincular biblioteca de um mod não declarado em `dependencies`: no Android, `library "x.android64.so" not found`. Já aconteceu no GeoBR GDPS 1.0.0.
-- `matjson::Value()` é objeto vazio, não `null`; use `matjson::Value(nullptr)`. Também já causou bug no GeoBR.
+- Vincular biblioteca de um mod não declarado em `dependencies`: no Android, `library "x.android64.so" not found`.
+- `matjson::Value()` é objeto vazio, não `null`; use `matjson::Value(nullptr)`.
 - NDK r28 com Geode 6: falta `std::atomic_ref`. Use o NDK r29.
 
 ## Limitações

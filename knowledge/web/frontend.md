@@ -1,6 +1,6 @@
 # Frontend
 
-LZ Labs usa Next.js 16 + React 19 + Tailwind 4; o PulseBreak usa Preact + Canvas; Mods.geode é estático.
+Vale para React com Next.js, Preact, Canvas e páginas estáticas.
 
 ## Conceitos
 

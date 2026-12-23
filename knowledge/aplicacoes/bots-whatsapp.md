@@ -1,6 +1,6 @@
 # Bots de WhatsApp com Baileys
 
-Aplica-se ao [Togi Bot](../../projects/togi-bot/PROJECT.md).
+Como estruturar um bot de WhatsApp em Node.js e os riscos de usar um cliente não oficial.
 
 ## Conceitos
 

@@ -21,4 +21,4 @@ Migração compatível → servidor → cliente → remoção do antigo só quan
 
 ## Pronto quando
 
-Outra pessoa consegue ir do artefato publicado ao commit e recompilar. O histórico do GeoBR mostra o custo de pular isso: veja [problemas conhecidos](../../projects/geobr-mod/KNOWN_ISSUES.md).
+Outra pessoa consegue ir do artefato publicado ao commit e recompilar. Publicar sem enviar o código faz a próxima versão perder correções.

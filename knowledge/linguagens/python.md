@@ -1,6 +1,6 @@
 # Python
 
-Usado nas ferramentas de build, geração de arte e testes do GeoBR e do Knockout, e no backend do NOMA (FastAPI).
+Boa escolha para automação, ferramentas de build, testes, dados e APIs.
 
 ## Conceitos
 

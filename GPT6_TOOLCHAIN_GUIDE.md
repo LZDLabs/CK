@@ -7,11 +7,10 @@ Caminho mais curto do pedido ao artefato. Versões em [versions.env](toolchains/
 | Tarefa | Comandos | Conferir |
 |---|---|---|
 | C/C++ e ARM64 | `scripts/install/linux.sh --all` | `doctor.sh --profile cpp` |
-| Web, backend, LZ Labs | Node 22 | `doctor.sh --profile node` |
-| Togi Bot | Node 24 | `node -v` |
-| Android, PulseBreak | `linux.sh --jdk`, `android-sdk.sh` | `doctor.sh --profile android` |
-| Geode, GeoBR | anterior + `android-sdk.sh --ndk`, `geode.sh` | `doctor.sh --profile geode` |
-| Knockout | `godot.sh --templates` | `doctor.sh --profile godot` |
+| Web e backend | Node 22 | `doctor.sh --profile node` |
+| Android | `linux.sh --jdk`, `android-sdk.sh` | `doctor.sh --profile android` |
+| Mod Geode | anterior + `android-sdk.sh --ndk`, `geode.sh` | `doctor.sh --profile geode` |
+| Jogo Godot | `godot.sh --templates` | `doctor.sh --profile godot` |
 
 ## Compilar
 
@@ -23,7 +22,7 @@ Caminho mais curto do pedido ao artefato. Versões em [versions.env](toolchains/
 | Site | `npm ci && npm run build` |
 | Pacote reproduzível | `build-system/package.sh PASTA nome-1.0.0` |
 
-Projetos com processo próprio: leia `projects/NOME/BUILD.md`.
+Projetos com processo próprio: leia a documentação deles.
 
 ## Rede necessária
 
@@ -41,7 +40,7 @@ Instale com rede e, depois, trabalhe com a rede fechada se o código não for co
 ## Armadilhas já pagas
 
 1. NDK r28 não compila Geode 6: use r29.
-2. GeoBR com Geode 6.0.0: `-DFMT_MODULE=OFF`.
+2. Erro do `fmt` com Geode 6.0.0: `-DFMT_MODULE=OFF`.
 3. Alpine não roda NDK nem Godot oficiais.
 4. Godot sai com 0 mesmo com erro: leia o log.
 5. APK assinado com chave descartável não se publica.

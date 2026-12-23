@@ -1,6 +1,6 @@
 # C++
 
-Usado no GeoBR (C++23, Geode SDK) e no template [cpp-cmake](../../templates/cpp-cmake/CMakeLists.txt) (C++20).
+Projetos base: templates [cpp-cmake](../../templates/cpp-cmake/CMakeLists.txt) (C++20) e [cpp-geode-mod](../../templates/cpp-geode-mod/CMakeLists.txt) (C++23).
 
 ## Conceitos
 

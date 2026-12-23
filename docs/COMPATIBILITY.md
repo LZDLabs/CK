@@ -30,6 +30,4 @@ O Clang consome memória por processo. Se o build do Geode for encerrado sem exp
 | Alvo | Mínimo |
 |---|---|
 | Template Android | veja `minSdk` em `templates/android-kotlin/app/build.gradle.kts` |
-| PulseBreak | Android 7 (API 24) |
-| Knockout | Android 5 (API 21), segundo a documentação do projeto |
-| GeoBR | Android ARM64, na versão exata do GD |
+| Mod Geode | Android ARM64, na versão exata do GD |

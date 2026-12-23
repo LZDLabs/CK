@@ -1,15 +1,15 @@
 ---
 name: continuar-projeto
-description: Retoma um projeto existente da LZD Labs sem perder decisões nem inventar estado, e entrega a próxima etapa documentada. Use ao assumir ou devolver trabalho.
+description: Retoma um projeto existente sem perder decisões nem inventar estado, e entrega a próxima etapa documentada. Use ao assumir ou devolver trabalho.
 ---
 
 # Continuar um projeto
 
 ## Ao assumir
 
-1. Leia em `projects/NOME/`: `PROJECT.md`, `KNOWN_ISSUES.md`, `NEXT_STEPS.md`.
+1. Leia a documentação do projeto: `README.md`, `AGENTS.md`, `KNOWN_ISSUES.md` e `NEXT_STEPS.md`, se existirem.
 2. Obtenha o código (os repositórios privados exigem acesso) e leia as instruções **de lá**. Em conflito, o código vence a documentação.
-3. Confirme branch e versão: `git branch -a`, `git log --oneline -10`. O estado aqui descrito tem data.
+3. Confirme branch e versão: `git branch -a`, `git log --oneline -10`. Documentação envelhece.
 4. Rode build e testes **antes** de mexer e anote falhas que já existiam.
 5. Combine o escopo: uma tarefa por vez.
 

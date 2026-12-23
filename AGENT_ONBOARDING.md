@@ -18,8 +18,8 @@ Confirme com um comando simples, como `uname -a`, em vez de supor.
 
 ```text
 AGENTS.md        regras curtas            skills/     como fazer uma tarefa
-projects/        estado de cada projeto   workflows/  sequência completa
-agents/          papéis                   knowledge/  teoria e exemplos
+agents/          papéis                   workflows/  sequência completa
+templates/       projetos iniciais        knowledge/  teoria e exemplos
 toolchains/      versões                  docs/STATUS.md  o que é verdade hoje
 ```
 
@@ -36,7 +36,7 @@ scripts/doctor.sh --profile all          # cada falta vem com a correção
 scripts/install/linux.sh --all
 scripts/install/android-sdk.sh --ndk     # Android e Geode
 scripts/install/geode.sh                 # mods
-scripts/install/godot.sh --templates     # Knockout
+scripts/install/godot.sh --templates     # jogos Godot
 ```
 
 Sem poder instalar? Use [Docker](environment/docker/README.md) ou a CI.
@@ -47,9 +47,11 @@ Use os scripts de [build-system](build-system/README.md). Eles conferem o artefa
 
 ## 6. Trabalhe em um projeto
 
-1. Leia `PROJECT.md`, `ARCHITECTURE.md`, `KNOWN_ISSUES.md` e `NEXT_STEPS.md` dele.
-2. Peça acesso ao repositório privado, se for o caso. Não tente contornar a falta de acesso.
-3. Compare branch, versão e data com o que está escrito aqui.
+Este repositório não contém projetos: é a base para trabalhar nos da pessoa.
+
+1. Leia o README, as instruções para agentes e as pendências do projeto.
+2. Se faltar acesso, peça. Não tente contornar.
+3. Compare a documentação com o código, a branch e a versão reais.
 4. Rode a linha de base antes de mexer.
 5. Siga o fluxo de [desenvolvimento](workflows/desenvolvimento.md).
 
@@ -59,7 +61,7 @@ Use os scripts de [build-system](build-system/README.md). Eles conferem o artefa
 
 ## 8. Preserve decisões
 
-As tabelas "Decisões a preservar" de cada `ARCHITECTURE.md` existem porque a alternativa já causou problema ou risco. Mudar é possível, com motivo novo escrito ao lado.
+Decisão registrada costuma existir porque a alternativa já causou problema. Mudar é possível, com motivo novo escrito ao lado.
 
 ## 9. Atualize a documentação
 

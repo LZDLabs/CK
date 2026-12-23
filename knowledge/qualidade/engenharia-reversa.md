@@ -10,7 +10,7 @@
 
 ## Exemplo
 
-Auditar o próprio binário: quais bibliotecas ele exige? É a mesma ideia do `tests/elf_needed.py` do GeoBR, criado depois que uma dependência indevida impediu o mod de carregar.
+Auditar o próprio binário: quais bibliotecas ele exige? Uma dependência indevida impede a biblioteca de carregar no aparelho.
 
 ```python run
 import struct

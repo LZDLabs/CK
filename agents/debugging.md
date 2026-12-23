@@ -16,15 +16,15 @@ Siga [debug-sistematico](../skills/debug-sistematico/SKILL.md). O essencial:
 4. Correção na origem e teste de regressão que falha sem ela.
 5. Procure o mesmo erro em outros pontos.
 
-## Primeiras suspeitas por projeto
+## Primeiras suspeitas por tipo de projeto
 
-| Projeto | Confira cedo |
+| Tipo | Confira cedo |
 |---|---|
-| GeoBR | Versão do GD e do Geode, callback após sair da tela, biblioteca não declarada |
-| PulseBreak | Versão do motor diferente entre app e servidor, latência de áudio |
-| Knockout | Cliente e servidor de commits diferentes, UDP bloqueado |
-| Togi Bot | Duas instâncias, dependência `latest` que mudou |
-| LZ Labs | Cache do Next.js, dado dinâmico sem `Suspense` |
+| Mod Geode | Versão do GD e do Geode, callback após sair da tela, biblioteca não declarada |
+| Jogo com verificação no servidor | Versão do motor diferente entre app e servidor, latência de áudio |
+| Multiplayer Godot | Cliente e servidor de commits diferentes, UDP bloqueado |
+| Bot de WhatsApp | Duas instâncias, dependência `latest` que mudou |
+| Site Next.js | Cache do Next.js, dado dinâmico sem `Suspense` |
 
 ## Entrega
 

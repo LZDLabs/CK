@@ -1,6 +1,6 @@
 # Desenvolvimento de jogos
 
-Projeto base: [template Godot](../../templates/game-godot/scripts/match_rules.gd). Aplica-se ao Knockout (Godot 4.4) e ao PulseBreak (motor próprio).
+Projeto base: [template Godot](../../templates/game-godot/scripts/match_rules.gd). Os conceitos valem para Godot e para motor próprio.
 
 ## Conceitos
 
@@ -80,7 +80,7 @@ assert.equal(client.body.x, 5);
 ### Godot em particular
 
 - `--headless --import` antes de exportar: sem isso faltam recursos.
-- `renderer/rendering_method.mobile="gl_compatibility"` alcança mais aparelhos; o Knockout trocou para ele depois de um crash.
+- `renderer/rendering_method.mobile="gl_compatibility"` alcança mais aparelhos.
 - `_physics_process` para movimento, `_process` para visual. `multiplayer.is_server()` antes de qualquer decisão.
 - RPC `any_peer`: valide `multiplayer.get_remote_sender_id()`.
 

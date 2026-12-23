@@ -21,7 +21,7 @@ read -rs LZ_KEYSTORE_PASSWORD; read -rs LZ_KEY_PASSWORD; export LZ_KEYSTORE_PASS
 - **Nunca** crie uma chave nova para publicar um app existente: a Play recusa. Peça a chave ao dono.
 - Chave descartável serve para provar que o build funciona. O artefato dela não se publica.
 - Aumente `versionCode` a cada envio.
-- Projeto com ferramenta própria (o PulseBreak usa `tools/build-play.mjs`) segue a dele.
+- Projeto com ferramenta de build própria segue a dele.
 
 ## Se falhar
 

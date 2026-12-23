@@ -10,8 +10,6 @@ from pathlib import Path
 from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parent.parent
-PROJECT_FILES = ["PROJECT", "ARCHITECTURE", "ENVIRONMENT", "DEPENDENCIES", "BUILD",
-                 "TESTING", "KNOWN_ISSUES", "CHANGELOG", "NEXT_STEPS"]
 KNOWLEDGE_SECTIONS = ["Conceitos", "Exemplo", "Padrões recomendados", "Erros comuns", "Limitações", "Referências"]
 REQUIRED = ["README.md", "AGENTS.md", "AGENT_ONBOARDING.md", "GPT6_SETUP.md", "GPT6_CAPABILITIES.md",
             "GPT6_TOOLCHAIN_GUIDE.md", "GPT6_PROJECT_HANDOFF.md", "GPT6_LIMITATIONS.md", "docs/STATUS.md",
@@ -68,10 +66,6 @@ def main() -> int:
     for name in REQUIRED:
         if not (ROOT / name).is_file():
             errors.append(f"falta {name}")
-    for d in sorted(p for p in (ROOT / "projects").iterdir() if p.is_dir()):
-        for name in PROJECT_FILES:
-            if not (d / f"{name}.md").is_file():
-                errors.append(f"{d.relative_to(ROOT)}: falta {name}.md")
     knowledge = [f for f in (ROOT / "knowledge").rglob("*.md") if f.name != "README.md"]
     index = (ROOT / "knowledge/README.md").read_text("utf-8")
     for f in knowledge:

@@ -7,7 +7,7 @@
   "id": "lzlabs.template",
   "name": "LZ Template Mod",
   "version": "1.0.0",
-  "developer": "LZ Labs",
+  "developer": "Seu nome",
   "description": "Minimal starting point: one hook, one setting.",
   "settings": {
     "greet-on-menu": {

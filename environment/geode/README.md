@@ -15,7 +15,7 @@ build-system/geode.sh templates/cpp-geode-mod
 
 ## Várias versões ao mesmo tempo
 
-Cada versão do SDK fica em uma pasta. O GeoBR para GD 2.2091 usa a 6.0.0:
+Cada versão do SDK fica em uma pasta. Para um mod que pede a 6.0.0:
 
 ```bash
 scripts/install/geode.sh --version 6.0.0 --dir "$HOME/geode/6.0.0"
@@ -29,7 +29,7 @@ Nunca reaproveite a pasta de build entre versões.
 `geode.sh --dep outro.geode` extrai o pacote em `<build>/geode-deps/ID/`. O CMake do projeto declara o ID como externo, e o CLI deixa de procurar o perfil do jogo:
 
 ```cmake
-setup_geode_mod(${PROJECT_NAME} EXTERNALS geobr.gdps:1.0.3)
+setup_geode_mod(${PROJECT_NAME} EXTERNALS autor.outro-mod:1.0.0)
 ```
 
 ## Qual NDK é usado

@@ -24,7 +24,7 @@ O repositório não aumenta a capacidade do modelo. Ele oferece ferramentas, pro
 | Começar projeto | [templates](templates/README.md) |
 | Seguir um método | [skills](skills/README.md) e [workflows](workflows/README.md) |
 | Assumir uma função | [agents](agents/README.md) |
-| Continuar os cinco projetos | [projects](projects/README.md) |
+| Assumir um projeto seu | [Guia de passagem](GPT6_PROJECT_HANDOFF.md) |
 | Aprender um tema | [knowledge](knowledge/README.md) |
 
 ## Ler o doctor como dado
